@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the thesis and the original dataset."
+title: "Frequency-Specific EEG Markers of Dopaminergic Modulation in Parkinson's Disease: analysis code"
+authors:
+  - family-names: Hasib
+    given-names: Tanvir
+    affiliation: "Faculty of Computing and Informatics, Multimedia University, Malaysia"
+version: 1.0.0
+date-released: 2026-12-01
+license: MIT
+repository-code: "https://github.com/<your-username>/<repository-name>"
+keywords:
+  - EEG
+  - Parkinson's disease
+  - phase-amplitude coupling
+  - dopaminergic medication
+  - circular analysis
