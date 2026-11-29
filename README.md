@@ -103,9 +103,6 @@ The EEG data are not redistributed here. They are openly available from OpenNeur
 
 If you use this code, please cite the thesis (see `CITATION.cff`) and the dataset:
 
-- Rockhill, A. P., Jackson, N., George, J., Aron, A., & Swann, N. C. (2021). *UC San Diego Resting State EEG Data from Patients with Parkinson's Disease* (version 1.0.5). OpenNeuro. doi:10.18112/openneuro.ds002778.v1.0.5
-- George, J. S., Strunk, J., Mak-McCully, R., Houser, M., Poizner, H., & Aron, A. R. (2013). Dopaminergic therapy in Parkinson's disease decreases cortical beta band coherence in the resting state and increases cortical beta band power during executive control. *NeuroImage: Clinical*, 3, 261–270.
-
 ## Licence
 
 Code: MIT (see `LICENSE`). The dataset is subject to its own OpenNeuro licence.
