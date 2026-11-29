@@ -1,0 +1,209 @@
+PAC control analyses  -  29-Nov-2026 17:37:05
+Data folder: C:\Users\RTX2080Ti\Desktop\ex\New folder (2)\New folder\pd-eeg-pac\data\set
+
+Found 46 recordings: 16 HC, 15 PD OFF, 15 PD ON
+=== 1. Data integrity ===
+No duplicated or near-identical recordings found (MD5 and target-electrode correlation).
+
+=== 2. Group comparisons (Wilcoxon; r = rank-biserial, 95% bootstrap CI) ===
+-- PRIMARY OUTCOMES (C4, z-scored MVL) --
+deltabeta_MVLz         OFF vs HC  median   -0.051 vs    0.039  p = 0.2770, Holm p = 1.0000  r = -0.23 [-0.62,  0.19]
+deltabeta_MVLz         ON vs HC   median    0.010 vs    0.039  p = 0.9213, Holm p = 1.0000  r =  0.02 [-0.43,  0.43]
+deltabeta_MVLz         OFF vs ON  median   -0.051 vs    0.010  p = 0.1688, Holm p = 0.8441  r = -0.42 [-0.90,  0.15]
+betagamma_MVLz         OFF vs HC  median    1.868 vs    0.733  p = 0.3135, Holm p = 1.0000  r =  0.22 [-0.23,  0.63]
+betagamma_MVLz         ON vs HC   median    0.654 vs    0.733  p = 0.7369, Holm p = 1.0000  r = -0.07 [-0.49,  0.33]
+betagamma_MVLz         OFF vs ON  median    1.868 vs    0.654  p = 0.0043, Holm p = 0.0256  r =  0.80 [ 0.40,  0.98]
+
+-- Data quality --
+durSec                 OFF vs HC  median  191.000 vs  191.500  p = 0.6065  r =  0.11 [-0.31,  0.52]
+durSec                 ON vs HC   median  188.000 vs  191.500  p = 0.9367  r = -0.02 [-0.47,  0.41]
+durSec                 OFF vs ON  median  191.000 vs  188.000  p = 0.7731  r =  0.09 [-0.50,  0.65]
+nICsRemovedEst         OFF vs HC  median    1.000 vs    2.000  p = 0.5409  r = -0.13 [-0.53,  0.28]
+nICsRemovedEst         ON vs HC   median    1.000 vs    2.000  p = 0.5409  r = -0.13 [-0.52,  0.27]
+nICsRemovedEst         OFF vs ON  median    1.000 vs    1.000  p = 1.0000  r =   NaN [  NaN,   NaN]
+
+-- Band power and aperiodic parameters at C4 --
+deltaPowTgt            OFF vs HC  median    8.694 vs    6.531  p = 0.0168  r =  0.51 [ 0.12,  0.85]
+deltaPowTgt            ON vs HC   median    5.959 vs    6.531  p = 0.8588  r = -0.04 [-0.46,  0.39]
+deltaPowTgt            OFF vs ON  median    8.694 vs    5.959  p = 0.0730  r =  0.53 [ 0.00,  0.95]
+betaPowTgt             OFF vs HC  median   -2.570 vs   -5.302  p = 0.0121  r =  0.53 [ 0.17,  0.82]
+betaPowTgt             ON vs HC   median   -2.840 vs   -5.302  p = 0.0230  r =  0.48 [ 0.11,  0.80]
+betaPowTgt             OFF vs ON  median   -2.570 vs   -2.840  p = 0.4887  r =  0.22 [-0.35,  0.78]
+hgammaPowTgt           OFF vs HC  median  -10.970 vs  -16.895  p = 0.0086  r =  0.56 [ 0.18,  0.88]
+hgammaPowTgt           ON vs HC   median  -16.846 vs  -16.895  p = 0.9842  r =  0.01 [-0.43,  0.43]
+hgammaPowTgt           OFF vs ON  median  -10.970 vs  -16.846  p = 0.0009  r =  0.90 [ 0.65,  1.00]
+periodicBeta           OFF vs HC  median    5.148 vs    4.366  p = 0.4646  r =  0.16 [-0.26,  0.57]
+periodicBeta           ON vs HC   median    7.207 vs    4.366  p = 0.0661  r =  0.39 [ 0.00,  0.74]
+periodicBeta           OFF vs ON  median    5.148 vs    7.207  p = 0.0413  r = -0.60 [-0.93, -0.12]
+apExponent             OFF vs HC  median    0.992 vs    1.025  p = 0.8900  r = -0.03 [-0.46,  0.39]
+apExponent             ON vs HC   median    1.160 vs    1.025  p = 0.5665  r =  0.12 [-0.30,  0.57]
+apExponent             OFF vs ON  median    0.992 vs    1.160  p = 0.6387  r = -0.15 [-0.75,  0.42]
+apOffset               OFF vs HC  median    0.580 vs    0.461  p = 0.0721  r =  0.38 [-0.02,  0.73]
+apOffset               ON vs HC   median    0.642 vs    0.461  p = 0.2131  r =  0.27 [-0.14,  0.65]
+apOffset               OFF vs ON  median    0.580 vs    0.642  p = 0.7615  r =  0.10 [-0.52,  0.63]
+
+-- Artifact and waveform-shape indices --
+emgIndex               OFF vs HC  median   -4.119 vs   -6.385  p = 0.0151  r =  0.52 [ 0.14,  0.82]
+emgIndex               ON vs HC   median   -7.034 vs   -6.385  p = 0.9213  r = -0.02 [-0.44,  0.40]
+emgIndex               OFF vs ON  median   -4.119 vs   -7.034  p = 0.0009  r =  0.90 [ 0.60,  1.00]
+waveSharpLogRatio      OFF vs HC  median    0.001 vs   -0.005  p = 0.4177  r =  0.18 [-0.25,  0.58]
+waveSharpLogRatio      ON vs HC   median    0.000 vs   -0.005  p = 0.5936  r =  0.12 [-0.32,  0.55]
+waveSharpLogRatio      OFF vs ON  median    0.001 vs    0.000  p = 0.3591  r =  0.28 [-0.30,  0.90]
+waveSharpAbs           OFF vs HC  median    0.007 vs    0.008  p = 0.3529  r = -0.20 [-0.60,  0.22]
+waveSharpAbs           ON vs HC   median    0.002 vs    0.008  p = 0.0032  r = -0.62 [-0.89, -0.28]
+waveSharpAbs           OFF vs ON  median    0.007 vs    0.002  p = 0.0946  r =  0.50 [-0.10,  0.88]
+waveRiseDecay          OFF vs HC  median    0.502 vs    0.502  p = 0.6494  r = -0.10 [-0.50,  0.35]
+waveRiseDecay          ON vs HC   median    0.498 vs    0.502  p = 0.8588  r = -0.04 [-0.45,  0.36]
+waveRiseDecay          OFF vs ON  median    0.502 vs    0.498  p = 0.8904  r =  0.05 [-0.53,  0.65]
+waveRDAbs              OFF vs HC  median    0.005 vs    0.006  p = 0.4177  r = -0.18 [-0.58,  0.25]
+waveRDAbs              ON vs HC   median    0.006 vs    0.006  p = 0.8588  r = -0.04 [-0.47,  0.40]
+waveRDAbs              OFF vs ON  median    0.005 vs    0.006  p = 0.5995  r = -0.17 [-0.71,  0.42]
+
+-- Robustness: reference, estimator, blink exclusion --
+deltabeta_avgRef       OFF vs HC  median    0.148 vs    0.019  p = 0.1094  r =  0.34 [-0.07,  0.72]
+deltabeta_avgRef       ON vs HC   median    0.110 vs    0.019  p = 0.1727  r =  0.29 [-0.10,  0.68]
+deltabeta_avgRef       OFF vs ON  median    0.148 vs    0.110  p = 0.9341  r =  0.03 [-0.53,  0.62]
+betagamma_avgRef       OFF vs HC  median    2.533 vs    1.253  p = 0.3135  r =  0.22 [-0.20,  0.62]
+betagamma_avgRef       ON vs HC   median    1.184 vs    1.253  p = 0.6212  r = -0.11 [-0.51,  0.33]
+betagamma_avgRef       OFF vs ON  median    2.533 vs    1.184  p = 0.0730  r =  0.53 [-0.02,  0.88]
+deltabeta_TortMI       OFF vs HC  median    0.000 vs    0.000  p = 0.5665  r = -0.12 [-0.57,  0.33]
+deltabeta_TortMI       ON vs HC   median    0.000 vs    0.000  p = 0.8900  r = -0.03 [-0.44,  0.40]
+deltabeta_TortMI       OFF vs ON  median    0.000 vs    0.000  p = 0.8040  r =  0.08 [-0.50,  0.67]
+betagamma_TortMI       OFF vs HC  median    0.000 vs    0.000  p = 0.1009  r =  0.35 [-0.07,  0.74]
+betagamma_TortMI       ON vs HC   median    0.000 vs    0.000  p = 0.9527  r =  0.02 [-0.41,  0.43]
+betagamma_TortMI       OFF vs ON  median    0.000 vs    0.000  p = 0.0181  r =  0.68 [ 0.22,  0.95]
+deltabeta_MVLnorm      OFF vs HC  median    0.014 vs    0.015  p = 0.3328  r = -0.21 [-0.62,  0.23]
+deltabeta_MVLnorm      ON vs HC   median    0.014 vs    0.015  p = 0.7669  r = -0.07 [-0.50,  0.34]
+deltabeta_MVLnorm      OFF vs ON  median    0.014 vs    0.014  p = 0.8040  r = -0.08 [-0.63,  0.48]
+betagamma_MVLnorm      OFF vs HC  median    0.010 vs    0.006  p = 0.1727  r =  0.29 [-0.12,  0.71]
+betagamma_MVLnorm      ON vs HC   median    0.006 vs    0.006  p = 0.9213  r =  0.02 [-0.39,  0.45]
+betagamma_MVLnorm      OFF vs ON  median    0.010 vs    0.006  p = 0.0103  r =  0.73 [ 0.25,  0.95]
+
+-- Spatial specificity (neighbours, C3/C4, T7/T8) --
+deltabeta_AF4          OFF vs HC  median    0.107 vs    0.031  p = 0.8588  r =  0.04 [-0.38,  0.46]
+deltabeta_AF4          ON vs HC   median    0.174 vs    0.031  p = 0.0552  r =  0.41 [ 0.01,  0.75]
+deltabeta_AF4          OFF vs ON  median    0.107 vs    0.174  p = 0.1070  r = -0.48 [-0.87,  0.08]
+deltabeta_F8           OFF vs HC  median    0.026 vs    0.077  p = 1.0000  r =  0.00 [-0.43,  0.43]
+deltabeta_F8           ON vs HC   median    0.067 vs    0.077  p = 0.8900  r =  0.03 [-0.40,  0.45]
+deltabeta_F8           OFF vs ON  median    0.026 vs    0.067  p = 0.4887  r = -0.22 [-0.75,  0.37]
+deltabeta_FC2          OFF vs HC  median    0.112 vs    0.002  p = 0.2599  r =  0.24 [-0.18,  0.64]
+deltabeta_FC2          ON vs HC   median    0.191 vs    0.002  p = 0.3529  r =  0.20 [-0.22,  0.60]
+deltabeta_FC2          OFF vs ON  median    0.112 vs    0.191  p = 0.9780  r =  0.02 [-0.53,  0.63]
+deltabeta_FC6          OFF vs HC  median   -0.004 vs    0.040  p = 0.6212  r =  0.11 [-0.32,  0.52]
+deltabeta_FC6          ON vs HC   median    0.061 vs    0.040  p = 0.3328  r =  0.21 [-0.23,  0.59]
+deltabeta_FC6          OFF vs ON  median   -0.004 vs    0.061  p = 0.5614  r = -0.18 [-0.77,  0.38]
+deltabeta_Fz           OFF vs HC  median   -0.017 vs    0.069  p = 0.6212  r = -0.11 [-0.52,  0.31]
+deltabeta_Fz           ON vs HC   median    0.025 vs    0.069  p = 0.7669  r = -0.07 [-0.51,  0.38]
+deltabeta_Fz           OFF vs ON  median   -0.017 vs    0.025  p = 0.6387  r = -0.15 [-0.72,  0.45]
+deltabeta_C3           OFF vs HC  median    0.008 vs   -0.089  p = 0.2949  r =  0.23 [-0.18,  0.62]
+deltabeta_C3           ON vs HC   median    0.030 vs   -0.089  p = 0.5143  r =  0.14 [-0.28,  0.55]
+deltabeta_C3           OFF vs ON  median    0.008 vs    0.030  p = 0.6387  r =  0.15 [-0.45,  0.67]
+deltabeta_T7           OFF vs HC  median   -0.096 vs   -0.112  p = 0.5665  r =  0.12 [-0.30,  0.53]
+deltabeta_T7           ON vs HC   median    0.172 vs   -0.112  p = 0.0006  r =  0.73 [ 0.42,  0.93]
+deltabeta_T7           OFF vs ON  median   -0.096 vs    0.172  p = 0.0637  r = -0.55 [-1.00, -0.03]
+deltabeta_T8           OFF vs HC  median   -0.030 vs    0.042  p = 0.6494  r = -0.10 [-0.52,  0.33]
+deltabeta_T8           ON vs HC   median    0.240 vs    0.042  p = 0.1854  r =  0.28 [-0.14,  0.68]
+deltabeta_T8           OFF vs ON  median   -0.030 vs    0.240  p = 0.1354  r = -0.45 [-0.85,  0.12]
+betagamma_AF4          OFF vs HC  median    2.693 vs    3.215  p = 0.2949  r = -0.23 [-0.62,  0.20]
+betagamma_AF4          ON vs HC   median    2.486 vs    3.215  p = 0.4891  r = -0.15 [-0.56,  0.27]
+betagamma_AF4          OFF vs ON  median    2.693 vs    2.486  p = 0.9341  r = -0.03 [-0.57,  0.61]
+betagamma_F8           OFF vs HC  median    2.042 vs    1.813  p = 0.7669  r = -0.07 [-0.48,  0.38]
+betagamma_F8           ON vs HC   median    1.425 vs    1.813  p = 0.1727  r = -0.29 [-0.66,  0.14]
+betagamma_F8           OFF vs ON  median    2.042 vs    1.425  p = 0.2078  r =  0.38 [-0.22,  0.82]
+betagamma_FC2          OFF vs HC  median    1.028 vs    0.536  p = 0.3738  r =  0.19 [-0.24,  0.61]
+betagamma_FC2          ON vs HC   median    0.225 vs    0.536  p = 0.9527  r = -0.02 [-0.43,  0.43]
+betagamma_FC2          OFF vs ON  median    1.028 vs    0.225  p = 0.4212  r =  0.25 [-0.35,  0.77]
+betagamma_FC6          OFF vs HC  median    3.883 vs    2.271  p = 0.1491  r =  0.31 [-0.11,  0.67]
+betagamma_FC6          ON vs HC   median    4.372 vs    2.271  p = 0.3529  r =  0.20 [-0.21,  0.59]
+betagamma_FC6          OFF vs ON  median    3.883 vs    4.372  p = 0.6788  r =  0.13 [-0.47,  0.68]
+betagamma_Fz           OFF vs HC  median    0.454 vs    0.281  p = 0.7073  r =  0.08 [-0.34,  0.52]
+betagamma_Fz           ON vs HC   median    0.397 vs    0.281  p = 0.8900  r =  0.03 [-0.38,  0.45]
+betagamma_Fz           OFF vs ON  median    0.454 vs    0.397  p = 0.6788  r = -0.13 [-0.67,  0.50]
+betagamma_C3           OFF vs HC  median    1.428 vs    0.564  p = 0.2599  r =  0.24 [-0.17,  0.63]
+betagamma_C3           ON vs HC   median    0.236 vs    0.564  p = 0.1383  r = -0.32 [-0.69,  0.12]
+betagamma_C3           OFF vs ON  median    1.428 vs    0.236  p = 0.0946  r =  0.50 [-0.03,  0.93]
+betagamma_T7           OFF vs HC  median    2.090 vs    1.091  p = 0.5936  r =  0.12 [-0.30,  0.52]
+betagamma_T7           ON vs HC   median    0.857 vs    1.091  p = 0.7669  r = -0.07 [-0.49,  0.35]
+betagamma_T7           OFF vs ON  median    2.090 vs    0.857  p = 0.5245  r =  0.20 [-0.38,  0.73]
+betagamma_T8           OFF vs HC  median    4.344 vs    4.383  p = 0.9842  r =  0.01 [-0.41,  0.42]
+betagamma_T8           ON vs HC   median    1.783 vs    4.383  p = 0.0418  r = -0.43 [-0.78, -0.05]
+betagamma_T8           OFF vs ON  median    4.344 vs    1.783  p = 0.0353  r =  0.62 [ 0.10,  1.00]
+
+-- Nesting and complexity --
+nestZ                  OFF vs HC  median   -0.166 vs   -0.091  p = 1.0000  r =  0.00 [-0.41,  0.42]
+nestZ                  ON vs HC   median    0.124 vs   -0.091  p = 0.5143  r =  0.14 [-0.27,  0.54]
+nestZ                  OFF vs ON  median   -0.166 vs    0.124  p = 0.5614  r = -0.18 [-0.72,  0.42]
+specEnt                OFF vs HC  median    0.798 vs    0.775  p = 0.6212  r =  0.11 [-0.32,  0.52]
+specEnt                ON vs HC   median    0.764 vs    0.775  p = 0.9527  r = -0.02 [-0.44,  0.42]
+specEnt                OFF vs ON  median    0.798 vs    0.764  p = 1.0000  r =  0.00 [-0.57,  0.57]
+sampEn                 OFF vs HC  median    1.554 vs    1.568  p = 0.2770  r = -0.23 [-0.62,  0.18]
+sampEn                 ON vs HC   median    1.490 vs    1.568  p = 0.1280  r = -0.32 [-0.69,  0.08]
+sampEn                 OFF vs ON  median    1.554 vs    1.490  p = 0.2769  r =  0.33 [-0.25,  0.83]
+
+=== 3. Discrimination (descriptive, no independent test set) ===
+deltabeta    AUC HC vs OFF = 0.38;  decreased OFF->ON in 5/15 patients (33%, 95% CI 12-62%)
+betagamma    AUC HC vs OFF = 0.61;  decreased OFF->ON in 11/15 patients (73%, 95% CI 45-92%)
+
+=== 4. Linear mixed models in PD (PAC ~ condition + covariates + (1|subject)) ===
+deltabeta_MVLz  no covariates                                  b(OFF-ON) = -0.112 (SE 0.082), p = 0.1842
+deltabeta_MVLz  band power                                     b(OFF-ON) = -0.116 (SE 0.083), p = 0.1726
+deltabeta_MVLz  delta + periodic beta power                    b(OFF-ON) = -0.121 (SE 0.090), p = 0.1891
+   skipped (band power + blink rate): too few complete rows
+betagamma_MVLz  no covariates                                  b(OFF-ON) =  1.453 (SE 0.463), p = 0.0073
+betagamma_MVLz  band power                                     b(OFF-ON) =  0.951 (SE 0.541), p = 0.0961
+betagamma_MVLz  periodic beta + gamma power                    b(OFF-ON) =  0.816 (SE 0.459), p = 0.0927
+betagamma_MVLz  band power + EMG index                         b(OFF-ON) =  1.048 (SE 0.630), p = 0.1130
+betagamma_MVLz  beta waveform shape                            b(OFF-ON) =  1.695 (SE 0.530), p = 0.0068
+betagamma_MVLz  all                                            b(OFF-ON) =  1.250 (SE 0.709), p = 0.0955
+
+=== 5. Split-half reliability (ICC(3,1), all recordings) ===
+deltabeta    ICC = -0.13 (95% CI -0.40 to 0.17)
+betagamma    ICC = 0.59 (95% CI 0.36 to 0.75)
+
+=== 6. Nested coupling ===
+HC    nesting z: median -0.09; significant (p<.05) in 2/16 recordings; group test vs 0: p = 0.7564
+OFF   nesting z: median -0.17; significant (p<.05) in 0/15 recordings; group test vs 0: p = 0.8040
+ON    nesting z: median 0.12; significant (p<.05) in 0/15 recordings; group test vs 0: p = 0.6387
+Correlation of medication effects (delta-beta vs beta-gamma, OFF-ON): rho = 0.33, p = 0.226, 95% CI -0.28 to 0.73
+Caveat: if delta phase modulates beta AMPLITUDE (delta-beta PAC), beta phase is estimated more
+reliably at some delta phases, which alone can raise the nesting z. Interpret a positive nesting
+test together with the delta-beta result, not as independent proof of a three-level hierarchy.
+
+=== 7. Clinical correlations (exploratory) ===
+Delta deltabeta  vs dUPDRS    rho = -0.04, p = 0.874, 95% CI -0.64 to 0.51 (n = 15)
+Delta deltabeta  vs ledd      rho =  0.13, p = 0.636, 95% CI -0.45 to 0.65 (n = 15)
+Delta deltabeta  vs duration  rho = -0.22, p = 0.437, 95% CI -0.68 to 0.39 (n = 15)
+Delta betagamma  vs dUPDRS    rho = -0.51, p = 0.051, 95% CI -0.83 to 0.06 (n = 15)
+Delta betagamma  vs ledd      rho = -0.16, p = 0.573, 95% CI -0.69 to 0.44 (n = 15)
+Delta betagamma  vs duration  rho = -0.28, p = 0.304, 95% CI -0.74 to 0.27 (n = 15)
+
+=== 8. Sensitivity analyses ===
+deltabeta    OFF vs ON without pd11/pd14: p = 0.1465, r = -0.47 (n = 13)
+deltabeta    HC vs OFF without them:   p = 0.1958, r = -0.29
+deltabeta    leave-one-patient-out OFF vs ON: p range 0.0580-0.2958, r range -0.58--0.33
+betagamma    OFF vs ON without pd11/pd14: p = 0.0171, r = 0.74 (n = 13)
+betagamma    HC vs OFF without them:   p = 0.4967, r = 0.15
+betagamma    leave-one-patient-out OFF vs ON: p range 0.0023-0.0085, r range 0.77-0.87
+
+=== 9. Channel selection stability ===
+Full sample (none correction): selected C4. Top channels:
+   C4   11 significant contrast x band combinations
+   CP1  10 significant contrast x band combinations
+   Fz   10 significant contrast x band combinations
+   P7   9 significant contrast x band combinations
+   Oz   9 significant contrast x band combinations
+   CP5  8 significant contrast x band combinations
+Leave-one-subject-out: C4 selected (alone or tied) in 31/31 repetitions (100%).
+   C4           28
+   C4/Fz        1
+   CP1/C4       1
+   CP1/C4/Fz    1
+
+=== 10. Comodulogram cluster-based permutation tests (C4, z-scored MVL) ===
+deltabeta    OFF vs ON: 8 cluster(s); largest: sum(t) = -9.7, p = 0.4583; 0 cluster(s) with p < .05
+deltabeta    OFF vs HC: 6 cluster(s); largest: sum(t) = -4.9, p = 0.8860; 0 cluster(s) with p < .05
+betagamma    OFF vs ON: 4 cluster(s); largest: sum(t) = 362.3, p = 0.0044; 2 cluster(s) with p < .05
+betagamma    OFF vs HC: 3 cluster(s); largest: sum(t) = 6.5, p = 0.4153; 0 cluster(s) with p < .05
+
+Figures written to C:\Users\RTX2080Ti\Desktop\ex\New folder (2)\New folder\pd-eeg-pac\results\C4\figures
+Done.
