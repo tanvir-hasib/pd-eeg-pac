@@ -1,0 +1,24 @@
+# EEG data (download from OpenNeuro; see data/README.md)
+*.set
+*.fdt
+*.bdf
+*.edf
+data/set/
+data/raw/
+
+# Large intermediate files written by run_pac_controls.m
+*.mat
+results/**/features_cache.mat
+
+# MATLAB / Python clutter
+*.fig
+*.asv
+*.m~
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

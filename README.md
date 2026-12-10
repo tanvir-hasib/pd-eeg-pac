@@ -27,13 +27,22 @@ The answers in brief:
 │   │                              control analyses, statistics, figures
 │   ├── test_region_selection.m    whole-map vs circular vs cross-validated
 │   │                              comodulogram region selection (real data)
-│   └── simulate_region_selection.m  false-positive rate of each rule
-│                                    (500 simulated null data sets)
+│   ├── simulate_region_selection.m  false-positive rate of each rule
+│   │                                (500 simulated null data sets)
+│   ├── export_region_values.m     per-recording values for the region-selection
+│   │                              boxplot / scatter figure
+│   ├── test_max_mi.m              highest-MI (grid maximum) analysis at F4 with
+│   │                              surrogate, cross-validation, covariate and
+│   │                              reliability checks
+│   └── export_figure_data.m       data for the thesis figures (CSV)
 ├── python/
 │   ├── requirements.txt
 │   └── figures/
 │       ├── fig_pipeline_illustrated.py   Figure 3.1 (analysis pipeline)
-│       └── fig_montage.py                Figure 3.2 (electrode montage)
+│       ├── fig_montage.py                Figure 3.2 (electrode montage)
+│       ├── make_thesis_figures.py        Chapter 1-6 figures from the CSVs
+│       ├── fig_region_boxscatter.py      region-selection boxplot / scatter figure
+│       └── thesis_figures_latex.tex      LaTeX blocks for the figures
 ├── data/
 │   ├── README.md                  how to obtain and arrange the EEG data
 │   ├── clinical.csv               UPDRS-III OFF/ON, LEDD, disease duration
@@ -50,10 +59,10 @@ The answers in brief:
 - MATLAB R2019b or later
 - [EEGLAB](https://sccn.ucsd.edu/eeglab/) on the MATLAB path (only `pop_loadset` is used by the analysis scripts)
 - Statistics and Machine Learning Toolbox (`ranksum`, `signrank`, `fitlme`)
-- No Signal Processing Toolbox is needed: filtering, Welch spectra and the analytic signal are implemented in the script.
+- `run_pac_controls.m` needs no Signal Processing Toolbox: filtering, Welch spectra and the analytic signal are implemented in the script. `test_max_mi.m` reproduces the original highest-MI method and uses EEGLAB's `eegfilt`, `hilbert` and `pwelch`, so it needs the Signal Processing Toolbox.
 
 **Figures**
-- Python 3.9 or later with `numpy` and `matplotlib` (`pip install -r python/requirements.txt`)
+- Python 3.9 or later with `numpy`, `pandas`, `scipy` and `matplotlib` (`pip install -r python/requirements.txt`)
 
 ## Reproducing the analysis
 
@@ -73,12 +82,16 @@ The answers in brief:
 
 5. **Null simulation.** Run `matlab/simulate_region_selection.m` to estimate the false-positive rate of each rule (no data needed).
 
-6. **Figures 3.1 and 3.2.**
+6. **Highest-MI analysis (F4).** Run `matlab/test_max_mi.m`. It computes the maximum Tort MI over the delta–beta grid for each recording and tests it with time-shift surrogates, cross-validated peak selection, band-power covariates and split-half reliability. Results go to `results/F4/max_mi/`.
+
+7. **Figures 3.1 and 3.2.**
    ```bash
    cd python/figures
    python fig_pipeline_illustrated.py
    python fig_montage.py
    ```
+
+8. **Other thesis figures.** Run `matlab/export_figure_data.m` (writes `results/figure_data/`), then `python python/figures/make_thesis_figures.py`. For the region-selection boxplot / scatter figure, run `matlab/export_region_values.m`, then `python python/figures/fig_region_boxscatter.py`. Figures are written to `figures/thesis/`.
 
 Random seeds are fixed in every script. Bootstrap confidence intervals and cluster permutation p-values can differ in the third decimal place between a first run and a run that reuses the feature cache, because the cache skips the random draws used for the surrogates.
 

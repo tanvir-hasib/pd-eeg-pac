@@ -1,0 +1,173 @@
+% =============================================================================
+% Figure blocks for the figures made by make_thesis_figures.py
+% Copy each block into the chapter and section named above it, and cite it in
+% the text (\ref{...}) before or near where it appears. Captions describe
+% the figures; check any number in a caption against your final results.
+% The PDF files are assumed to be in Figures/New/ (change the path if needed).
+% =============================================================================
+
+% ---------------------------------------------------------------- CHAPTER 1
+% Section 1.1 Research Background (after the paragraph introducing PAC)
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{Figures/New/fig_ch1_concept.pdf}
+    \caption{Conceptual framework of the thesis. Loss of dopaminergic neurons leads to excessive beta synchrony in the basal ganglia, which is relayed to motor cortex, where local firing becomes locked to the phase of the beta rhythm. At the scalp, this would appear as beta--gamma phase--amplitude coupling. Levodopa restores dopaminergic signalling. The thesis asks whether this coupling is reduced by medication and whether it can be measured with scalp EEG.}
+    \label{fig:concept}
+\end{figure}
+
+% ---------------------------------------------------------------- CHAPTER 2
+% Section 2.1.3 Circuit Pathophysiology and Pathological Oscillations
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{Figures/New/fig_ch2_circuit.pdf}
+    \caption{The cortico--basal ganglia circuit. (a)~Simplified connections of the direct, indirect and hyperdirect pathways. Dopamine from the substantia nigra pars compacta (SNc) excites D1-expressing and inhibits D2-expressing striatal neurons. In the dopamine-depleted state, activity in the loop between the external globus pallidus (GPe) and the subthalamic nucleus (STN) becomes excessively synchronized in the beta range. GPi/SNr, internal globus pallidus and substantia nigra pars reticulata. (b)~Schematic of the beta peak in subthalamic local field potentials, which is reduced by levodopa \cite{brown2001dopamine,kuhn2006reduction}. Illustration, not data.}
+    \label{fig:circuit}
+\end{figure}
+
+% Section 2.7.1 Definition and Proposed Functions (or 2.7.2 Estimating PAC)
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{Figures/New/fig_ch2_pac_concept.pdf}
+    \caption{Phase--amplitude coupling illustrated with synthetic signals. (a)~In the coupled signal, the amplitude of high-gamma activity (envelope, orange) rises and falls with the phase of a 20-Hz beta rhythm; in the uncoupled signal it does not. (b)~Mean gamma amplitude in 18 beta-phase bins is modulated only in the coupled signal. (c)~Each sample contributes a vector whose length is the gamma amplitude and whose angle is the beta phase; the mean vector (arrows) is long for the coupled and near zero for the uncoupled signal. (d)~The comodulogram of the coupled signal shows coupling at the phase frequency of the beta rhythm across the high-gamma range.}
+    \label{fig:pac_concept}
+\end{figure}
+
+% Section 2.7.3 Methodological Pitfalls (after the paragraph on region selection)
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{Figures/New/fig_ch2_circular_analysis.pdf}
+    \caption{Circular analysis illustrated with pure noise. (a)~Selecting the $3\times3$ region where the OFF--ON difference is largest and measuring the difference in the same data always yields a positive value. (b)~Selecting the region in one half of the data and measuring it in the other half removes this bias. (c)~Across 3000 simulated patients with no true effect, the circular rule (B) produces consistently positive differences, whereas the whole-map (A) and cross-validated (C) rules are centred on zero.}
+    \label{fig:circular}
+\end{figure}
+
+% ---------------------------------------------------------------- CHAPTER 3
+% Section 3.3 Dataset and Participants
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{Figures/New/fig_ch3_dataflow.pdf}
+    \caption{Participants, recordings and data flow. All 46 recordings passed the integrity checks and were analysed. Clinical scores were taken from the published table of George et al.\ \cite{george2013dopaminergic} and matched to the dataset by age, sex and disease duration.}
+    \label{fig:dataflow}
+\end{figure}
+
+% Section 3.8 Spectral Analysis
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{Figures/New/fig_ch3_aperiodic_example.pdf}
+    \caption{Separation of periodic and aperiodic activity in one recording (C4, PD OFF). (a)~Power spectrum with the aperiodic (1/$f$) fit; blue points are the frequencies used for the robust fit after excluding peaks. (b)~Power above the aperiodic fit. Periodic beta power is the largest value in the 13--30\,Hz range.}
+    \label{fig:aperiodic}
+\end{figure}
+
+% Section 3.10 Phase--Amplitude Coupling (end of 3.10.2 Mean Vector Length)
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{Figures/New/fig_ch3_pac_example.pdf}
+    \caption{Computation of the surrogate-normalized mean vector length for one frequency pair in one recording (C4, PD OFF; beta phase 27\,Hz, high-gamma amplitude centred on 90\,Hz). (a)~Raw signal, beta-filtered signal coloured by instantaneous phase, and high-gamma signal with its amplitude envelope (500\,ms shown). (b)~Mean high-gamma amplitude in 18 beta-phase bins over the whole recording. (c)~Amplitude--phase vectors (random subsample) and their mean vector. (d)~The observed MVL compared with 200 circular time-shift surrogates; the $z$-score gives $\mathrm{MVL}_z$.}
+    \label{fig:pac_example}
+\end{figure}
+
+% Section 3.11.3 Waveform Shape
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{Figures/New/fig_ch3_waveform_example.pdf}
+    \caption{Beta waveform shape (C4, PD OFF). (a)~Peaks and troughs of the 1--40\,Hz signal located between zero crossings of the 13--30\,Hz signal. (b)~Sharpness is the mean voltage difference between each extremum and the points 5\,ms before and after it; rise and decay times are measured from trough to peak and from peak to the next trough.}
+    \label{fig:waveform_example}
+\end{figure}
+
+% ---------------------------------------------------------------- CHAPTER 4
+% Section 4.2.2 Systematic Channel Selection (with or instead of Table 4.1)
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{Figures/New/fig_ch4_channel_selection.pdf}
+    \caption{Systematic channel selection. (a)~Signed $-\log_{10} p$ of the band-power comparison for each channel, band and contrast (red: first condition higher). Dots mark uncorrected $p<.05$. Fp1, Fp2 and the reference Cz were excluded. (b)~Number of significant contrast--band combinations per channel (maximum 18).}
+    \label{fig:channel_selection}
+\end{figure}
+
+% Section 4.3 Spectral Measures
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{Figures/New/fig_ch4_psd.pdf}
+    \caption{Power spectra at C4 (mean and 95\% confidence interval) for HC, PD OFF and PD ON. (a)~1--45\,Hz, logarithmic frequency axis. (b)~55--125\,Hz; the shaded region is the high-gamma band used for coupling. Line-noise frequencies were interpolated before analysis and are masked.}
+    \label{fig:psd}
+\end{figure}
+
+% Section 4.4.3 Spatial Specificity (with or instead of Table 4.4)
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{Figures/New/fig_ch4_spatial.pdf}
+    \caption{Spatial distribution of the medication effect. Rank-biserial correlation for PD OFF vs PD ON at each examined electrode for (a)~delta--beta and (b)~beta--gamma PAC (red: higher OFF). Black outlines mark uncorrected $p<.05$; grey dots are electrodes not examined.}
+    \label{fig:spatial}
+\end{figure}
+
+% Section 4.5 Control Analyses (start of the section, as an overview)
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{Figures/New/fig_ch4_forest.pdf}
+    \caption{Robustness of the medication effect on beta--gamma PAC at C4 (red) and F4 (orange). (a)~Rank-biserial correlation (95\% bootstrap CI) for the primary analysis and each alternative reference, estimator and exclusion; diamonds show the median and range across leave-one-patient-out analyses. Delta--beta PAC is shown for reference. (b)~OFF--ON difference in linear mixed models with different covariates (95\% CI). Filled symbols: $p<.05$.}
+    \label{fig:forest}
+\end{figure}
+
+% Section 4.5.2 Muscle Activity
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{Figures/New/fig_ch4_pac_vs_emg.pdf}
+    \caption{Beta--gamma PAC and muscle activity. Medication-induced change (OFF $-$ ON) in PAC against the change in the EMG index at (a)~C4 and (b)~F4, one point per patient. (c)~PAC at C4 against the EMG index across all 46 recordings. Spearman correlations are shown; dashed lines are least-squares fits for display.}
+    \label{fig:pac_emg}
+\end{figure}
+
+% Section 4.5.3 Waveform Shape
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{Figures/New/fig_ch4_beta_cycle.pdf}
+    \caption{Beta waveform at C4. (a)~Trough-aligned average of high-amplitude beta cycles (1--40\,Hz signal, normalized per recording; mean and 95\% CI). (b)~Within-patient difference between OFF and ON (mean and 95\% CI).}
+    \label{fig:beta_cycle}
+\end{figure}
+
+% Section 4.5.4 Reference, Estimator and Reliability
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{Figures/New/fig_ch4_reliability.pdf}
+    \caption{Split-half reliability at C4. PAC in the first half of each recording against PAC in the second half for (a)~delta--beta and (b)~beta--gamma coupling (all 46 recordings). The dashed line is the line of identity.}
+    \label{fig:reliability}
+\end{figure}
+
+% Section 4.6 Comodulogram Region Selection (with Table 4.7)
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{Figures/New/fig_ch4_region_simulation.pdf}
+    \caption{Distribution of OFF vs ON $p$-values in 500 simulated data sets with no true effect for each comodulogram summary rule: (a)~whole map, (b)~circular box and (c)~cross-validated box. The dashed line is the count expected if $p$-values are uniform. All 500 $p$-values of the circular rule fall in the first bin.}
+    \label{fig:region_simulation}
+\end{figure}
+
+% Section 4.7 Nested Coupling
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{Figures/New/fig_ch4_nesting.pdf}
+    \caption{Test of nested coupling at C4. (a)~Beta--gamma coupling in six delta-phase bins, relative to each recording's mean (group mean $\pm$ SEM). (b)~Nesting index of each recording relative to surrogates; bars are medians and the dashed line marks $z=1.96$.}
+    \label{fig:nesting}
+\end{figure}
+
+% Section 4.9 Clinical Correlations (with Table 4.8)
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{Figures/New/fig_ch4_clinical.pdf}
+    \caption{Medication-induced change in beta--gamma PAC against improvement in UPDRS-III at (a)~C4 and (b)~F4. Each point is one patient. The associations have opposite signs at the two electrodes.}
+    \label{fig:clinical}
+\end{figure}
+
+% ---------------------------------------------------------------- CHAPTER 5
+% Section 5.2.1 Alternative Explanations
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{Figures/New/fig_ch5_evidence_map.pdf}
+    \caption{Evidence for and against a muscular explanation of the medication effect on beta--gamma PAC at C4, summarizing the results of Section~\ref{sec:r_controls}.}
+    \label{fig:evidence_map}
+\end{figure}
+
+% ---------------------------------------------------------------- CHAPTER 6
+% Section 6.4 Requirements for Clinical Translation
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{Figures/New/fig_ch6_roadmap.pdf}
+    \caption{Steps between a group-level effect and individual clinical use of scalp beta--gamma PAC. This thesis provides the first step; the remaining steps are described in Section~\ref{sec:clin_translation}.}
+    \label{fig:roadmap}
+\end{figure}

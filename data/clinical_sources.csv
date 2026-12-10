@@ -1,0 +1,16 @@
+subject,george2013_table_row,age,sex,disease_duration_years,updrs3_on,updrs3_off,ledd_mg_per_day,ledd_calculation,notes
+pd3,1,52,f,9.0,33,43,755,Lev 300 + LevCR 100x0.75 + Rop 4mg + Amant 200 + Ras 1mg,
+pd5,2,67,f,2.0,22,28,400,Lev 300 + Ras 1mg,
+pd9,3,55,f,12.0,16,32,350,Lev 2.5x100 + Ras 1mg,
+pd6,4,62,f,8.0,34,40,200,Lev 1-3/day taken as 2x100,Used preprocessed data from EEGLAB .mat file instead of raw data for pd on
+pd12,5,74,m,1.0,44,47,1240,Lev 4-6/day taken as 5x100 + Ras 1mg + Rop 8mg x4 (=32 mg/day as published),"Published regimen lists ropinirole 8 mg x4/day (32 mg/day), above the 24 mg/day maximum; retained as published. LEDD would be 760 if 8 mg/day."
+pd11,6,71,f,1.0,20,20,400,Lev 300 + Ras 1mg,
+pd13,7,62,m,2.0,54,49,500,Lev 300 + Ras 1mg + Pram 1mg,
+pd14,8,63,m,2.0,31,38,260,Ras 1mg + RopXL 8mg,
+pd16,10,74,m,2.0,27,32,400,Lev 100x3 + Ras 1mg,Used preprocessed data from EEGLAB .mat file instead of raw data for pd on
+pd17,11,55,m,2.0,30,30,640,Lev 300 + Rop 12mg + Ras 1mg,
+pd19,12,69,f,6.0,30,38,550,Sel 5mg x2 + Pram 1.5mg x3,
+pd22,13,47,m,6.0,42,58,250,Sel 1mg + RopXL 12mg,
+pd23,14,66,f,3.0,36,44,500,Lev 300 + Ras 1mg + Pram 1mg,
+pd26,15,71,f,3.0,25,42,500,Lev 4x100 + Ras 1mg,
+pd28,16,61,m,9.0,46,48,1406,Lev 600 + LevCR 75 + RopXL 20mg + Ras 1mg + Ent (0.33 x 700 LD),
